@@ -1,4 +1,4 @@
-NucleoATAC was developed and tested on Ubuntu (14.04.1 LTS).  Ideally it would work across Unix platforms.  
+NucleoATAC was developed and tested on Ubuntu (14.04.1 LTS).  
 
 Python modules required:
 
