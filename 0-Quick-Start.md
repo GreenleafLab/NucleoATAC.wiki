@@ -1,7 +1,7 @@
 Installation: 
 
 ```
-git clone https://github.com/GreenleafLab/NucleoATAC.git
+wget https://github.com/GreenleafLab/NucleoATAC/archive/v0.1.0.tar.gz
 cd NucleoATAC
 pip install .
 ```
