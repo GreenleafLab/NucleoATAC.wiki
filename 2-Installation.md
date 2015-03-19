@@ -1,6 +1,9 @@
 Installation of NucleoATAC:
 
-1) Either clone repository or download latest release.  (In future, will upload package to PYPI to make this step unnecessary)
+1) Either download latest release or clone repository: 
+
+* `wget https://github.com/GreenleafLab/NucleoATAC/archive/v0.1.0.tar.gz`
+* `git clone https://github.com/GreenleafLab/NucleoATAC.git`
 
 2) Either:
 
