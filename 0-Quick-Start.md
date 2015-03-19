@@ -12,4 +12,4 @@ Calling nucleosomes:
 
 
 
-For more details, see [nucleoatac](https://github.com/GreenleafLab/NucleoATAC/wiki/6-nucleoatac)
+For more details, see [nucleoatac](https://github.com/GreenleafLab/NucleoATAC/wiki/5-nucleoatac)
