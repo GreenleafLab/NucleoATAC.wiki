@@ -1,4 +1,4 @@
-The pyatac command line function contains several subcommands.  To run a subcommand, run `pyatac subcommand`.  The available subcommands are:
+The pyatac command line function contains several subcommands.  To run a subcommand, run `pyatac subcommand ...`.  The available subcommands are:
 
 * ins
 * bias
