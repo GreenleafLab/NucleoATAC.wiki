@@ -1,12 +1,13 @@
 Installation: 
 
+For global install of latest version:
+
 ```
 git clone https://github.com/GreenleafLab/NucleoATAC.git
 cd NucleoATAC
 sudo pip install .
 ```
-
-For more details, see [Installation](https://github.com/GreenleafLab/NucleoATAC/wiki/2-Installation)
+For more details, alternate installation schemes, or trouble-shooting, see [Installation](https://github.com/GreenleafLab/NucleoATAC/wiki/2-Installation)
 
 Calling nucleosomes:
 
