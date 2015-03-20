@@ -15,3 +15,7 @@ For both, installation can be user-specific if desired.  See documentation for p
 Virtual Environment:
 
 Installing nucleoatac within a virtual environment is recommended!  Use [virtualenv](https://virtualenv.pypa.io/en/latest/) to create a virtual environment.  For some reason I've found that installing some of the dependencies (mainly scipy) prior to installing NucleoATAC (which will try to install all dependencies) seems to work best.  
+
+Troubleshooting:
+
+What is version of cython?  If you run `import cython` then `cython.__version__` is version 0.22?  I've found that even with the requirement for cython >= 0.22 in setup.py that NucleoATAC may install even if python doesn't automatically import cython v0.22.
