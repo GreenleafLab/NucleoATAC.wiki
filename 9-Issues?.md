@@ -1,1 +1,1 @@
-Report using [issues](https://github.com/GreenleafLab/NucleoATAC/)
+Report using [issues](https://github.com/GreenleafLab/NucleoATAC/issues)
