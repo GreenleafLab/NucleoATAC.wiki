@@ -11,3 +11,7 @@ Installation of NucleoATAC:
 * Use [setup.py](https://docs.python.org/2/install/), i.e. `python install setup.py` when in the NucleoATAC directory
 
 For both, installation can be user-specific if desired.  See documentation for pip or setup.py for options on how to do user-specific installation or other features of either installation method.
+
+Virtual Environment:
+
+Installing nucleoatac within a virtual environment is recommended!  Use [virtualenv](https://virtualenv.pypa.io/en/latest/) to create a virtual environment.  For some reason I've found that installing some of the dependencies (mainly scipy) prior to installing NucleoATAC (which will try to install all dependencies) seems to work best.  
