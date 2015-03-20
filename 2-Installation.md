@@ -2,7 +2,7 @@ Installation of NucleoATAC:
 
 1) Either download latest release or clone repository: 
 
-* `wget https://github.com/GreenleafLab/NucleoATAC/archive/v0.1.1.tar.gz`
+*  See [releases](https://github.com/GreenleafLab/NucleoATAC/releases)
 * `git clone https://github.com/GreenleafLab/NucleoATAC.git`
 
 2) Either:
