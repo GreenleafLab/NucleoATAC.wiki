@@ -20,6 +20,8 @@ Troubleshooting:
 
 What is version of cython?  If you run `import cython` then `cython.__version__` is version 0.22?  I've found that even with the requirement for cython >= 0.22 in setup.py that NucleoATAC may install even if python doesn't automatically import cython v0.22.
 
-Try installing in virtual environment (see above).
+Try installing in virtual environment (see above). Sometimes if older versions of some python packages are available it can be difficult to cleanly upgrade; using a virtual environment allows you to freshly install need packages.
+
+
 
 
